@@ -1,0 +1,119 @@
+/* Page background */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fb;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main container */
+.home-container {
+  max-width: 750px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+/* Icon box */
+.home-container > div:first-child {
+  width: 60px;
+  height: 60px;
+  background: #e0edff;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+}
+
+/* Title */
+.home-container h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1f2937;
+}
+
+/* Subtitle */
+.home-container h4 {
+  margin-top: 6px;
+  font-size: 15px;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+/* Section spacing */
+.input,
+.title,
+.company,
+.description {
+  margin-top: 20px;
+}
+
+/* Labels */
+h5 {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 600;
+}
+
+/* Input + textarea base */
+input,
+textarea {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+/* File input (fake upload box look) */
+.input input[type="file"] {
+  border: 2px dashed #d1d5db;
+  padding: 25px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #fafafa;
+}
+
+.input input[type="file"]:hover {
+  border-color: #3b82f6;
+}
+
+/* Textarea height */
+textarea {
+  min-height: 120px;
+  resize: none;
+}
+
+/* Button */
+.generate {
+  margin-top: 25px;
+  width: 100%;
+  padding: 14px;
+  background: #3b82f6;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Button hover */
+.generate:hover {
+  background: #2563eb;
+}
